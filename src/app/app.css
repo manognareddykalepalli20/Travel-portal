@@ -1,73 +1,41 @@
-
-nav {
-  background: #0d6efd;
-  padding: 15px 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+body{
+margin:0;
+font-family:Arial;
 }
 
-nav h2 {
-  color: white;
-  margin: 0;
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:black;
+color:white;
+padding:20px;
 }
 
-nav div a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-  font-weight: 500;
-  transition: 0.3s;
+.nav-links a{
+margin-left:20px;
+color:white;
+text-decoration:none;
 }
 
-nav div a:hover {
-  color: #ffd700;
+.hero{
+height:350px;
+background:url("https://images.pexels.com/photos/355465/pexels-photo-355465.jpeg") center/cover;
+color:white;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
 }
 
-.hero {
-  text-align: center;
-  padding: 60px 20px;
-  background: #f5f7fa;
+.hero h1{
+font-size:40px;
 }
 
-.hero h1 {
-  font-size: 40px;
-  margin-bottom: 10px;
-}
-
-.hero p {
-  font-size: 18px;
-  color: #555;
-  margin-bottom: 20px;
-}
-
-
-
-.hero-images {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  margin-top: 20px;
-}
-
-.hero-images img {
-  width: 200px;      /* smaller width */
-  height: 130px;     /* smaller height */
-  object-fit: cover; /* keeps image shape nice */
-  border-radius: 12px;
-}
-
-.hero button {
-  margin-top: 25px;
-  background: #0d6efd;
-  color: white;
-  border: none;
-  padding: 12px 25px;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 16px;
-}
-
-.hero button:hover {
-  background: #0b5ed7;
+.hero input{
+padding:10px;
+width:250px;
+border-radius:20px;
+border:none;
 }

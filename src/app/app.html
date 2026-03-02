@@ -1,23 +1,22 @@
-<nav>
-  <h2>Travel Portal</h2>
-  <div>
-    <a href="#">Home</a>
-    <a href="#">Destinations</a>
-    <a href="#">Bookings</a>
-    <a href="#">Contact</a>
+<nav class="navbar">
+  <h2>TravelPortal</h2>
+
+  <div class="nav-links">
+    <a routerLink="/">Home</a>
+    <a routerLink="/destinations">Destinations</a>
+    <a routerLink="/booking">Bookings</a>
+    <a routerLink="/contact">Contact</a>
   </div>
 </nav>
 
+<section class="hero">
+  <h1>Explore Your Next Adventure</h1>
+  <p>Discover breathtaking locations curated just for you.</p>
 
-<div class="hero">
-  <h1>Explore the World with Us 🌍</h1>
-  <p>Discover beautiful destinations and book your dream vacation easily.</p>
+  <input
+    type="text"
+    placeholder="Search destinations..."
+  />
+</section>
 
-  <button>Explore Now</button>
-
-  <div class="hero-images">
-    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
-    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee ">
-    <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b">
-  </div>
-</div>
+<router-outlet></router-outlet>

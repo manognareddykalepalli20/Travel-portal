@@ -1,1 +1,65 @@
-<p>booking works!</p>
+<h2>Booking Page</h2>
+
+<p>You are booking: <strong>{{ selectedPlace }}</strong></p>
+
+<form (ngSubmit)="submitBooking()" #bookingForm="ngForm">
+
+  <div>
+    <label>Name:</label><br>
+    <input type="text"
+           [(ngModel)]="name"
+           name="name"
+           required>
+  </div>
+
+  <br>
+
+  <div>
+    <label>Email:</label><br>
+    <input type="email"
+           [(ngModel)]="email"
+           name="email"
+           required>
+  </div>
+
+  <br>
+
+  <div>
+    <label>Date:</label><br>
+    <input type="date"
+           [(ngModel)]="date"
+           name="date"
+           required>
+  </div>
+
+  <br>
+
+  <button type="submit">Confirm Booking</button>
+
+</form>
+
+<br>
+
+<div *ngIf="bookingConfirmed">
+  <h3>✅ Booking Confirmed!</h3>
+  <p>
+    Thank you {{ name }}.
+    Your trip to {{ selectedPlace }} on {{ date }} is confirmed.
+  </p>
+</div>
+
+<hr>
+
+<h3>📋 Booking History</h3>
+
+<div *ngIf="bookings.length === 0">
+  <p>No bookings yet.</p>
+</div>
+
+<div *ngFor="let booking of bookings">
+  <p>
+    <strong>{{ booking.name }}</strong> booked
+    <strong>{{ booking.place }}</strong>
+    on {{ booking.date }}
+  </p>
+</div>
