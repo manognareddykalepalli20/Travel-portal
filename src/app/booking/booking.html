@@ -1,65 +1,37 @@
-<h2>Booking Page</h2>
+<div class="booking-container">
+  <h2>Book Your Tour</h2>
 
-<p>You are booking: <strong>{{ selectedPlace }}</strong></p>
+  
+  <label>Destination</label>
+  <input type="text" [(ngModel)]="destination" (change)="calculateAmount()" />
 
-<form (ngSubmit)="submitBooking()" #bookingForm="ngForm">
+  
+  <label>Start Date</label>
+  <input type="date" [(ngModel)]="startDate" [min]="minDate" (change)="calculateAmount()" />
 
-  <div>
-    <label>Name:</label><br>
-    <input type="text"
-           [(ngModel)]="name"
-           name="name"
-           required>
-  </div>
 
-  <br>
+  <label>End Date</label>
+  <input type="date" [(ngModel)]="endDate" [min]="startDate" (change)="calculateAmount()" />
 
-  <div>
-    <label>Email:</label><br>
-    <input type="email"
-           [(ngModel)]="email"
-           name="email"
-           required>
-  </div>
+  
+  <label>Number of People</label>
+  <input type="number" [(ngModel)]="people" (input)="calculateAmount()" min="1" />
 
-  <br>
+  
+  <label>Name</label>
+  <input type="text" [(ngModel)]="name" placeholder="Enter your name">
 
-  <div>
-    <label>Date:</label><br>
-    <input type="date"
-           [(ngModel)]="date"
-           name="date"
-           required>
-  </div>
+  
+  <label>Email</label>
+  <input type="email" [(ngModel)]="email" placeholder="Enter your email">
 
-  <br>
+  
+  <label>Phone</label>
+  <input type="text" [(ngModel)]="phone" placeholder="Enter your phone number">
 
-  <button type="submit">Confirm Booking</button>
+  
+  <p><b>Total Amount: ₹{{ totalAmount }}</b></p>
 
-</form>
-
-<br>
-
-<div *ngIf="bookingConfirmed">
-  <h3>✅ Booking Confirmed!</h3>
-  <p>
-    Thank you {{ name }}.
-    Your trip to {{ selectedPlace }} on {{ date }} is confirmed.
-  </p>
-</div>
-
-<hr>
-
-<h3>📋 Booking History</h3>
-
-<div *ngIf="bookings.length === 0">
-  <p>No bookings yet.</p>
-</div>
-
-<div *ngFor="let booking of bookings">
-  <p>
-    <strong>{{ booking.name }}</strong> booked
-    <strong>{{ booking.place }}</strong>
-    on {{ booking.date }}
-  </p>
+  
+  <button (click)="confirmBooking()">Confirm Booking</button>
 </div>

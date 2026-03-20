@@ -1,20 +1,20 @@
 <section class="hero">
   <h1>Explore Your Next Adventure</h1>
   <p>Discover breathing locations curated just for you.</p>
-  <input
-  type="text"
-  placeholder="search destinations..."
-  [(ngModel)]="searchText"
-  class="search-box"
+   <input
+    type="text"
+    [(ngModel)]="searchText"
+    placeholder="Search destinations..."
+    class="search-box"
   />
 </section>
-<!-- Tourism Places Section -->
+
 
 <h2 class="title">Tourism Places</h2>
 
 <div class="card-container">
 
-  <div class="card" *ngFor="let place of tourismPlaces()">
+  <div class="card" *ngFor="let place of tourismplaces">
 
     <img [src]="place.image" alt="{{place.name}}" class="place-image">
 
@@ -22,7 +22,7 @@
 
     <p>{{ place.description }}</p>
 
-    <button (click)="goToBooking(place.name)">
+    <button (click)="booknow(place.name)">
       Book Now
     </button>
 
@@ -32,13 +32,13 @@
 
 
 
-<!-- Devotional Places Section -->
+
 
 <h2 class="title">Devotional Places</h2>
 
 <div class="card-container">
 
-  <div class="card" *ngFor="let place of devotionalPlaces()">
+  <div class="card" *ngFor="let place of devotionalPlaces">
 
     <img [src]="place.image" alt="{{place.name}}" class="place-image">
 
@@ -46,7 +46,7 @@
 
     <p>{{ place.description }}</p>
 
-    <button (click)="goToBooking(place.name)">
+    <button (click)="booknow(place.name)">
       Book Now
     </button>
 

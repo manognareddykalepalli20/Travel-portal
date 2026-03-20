@@ -1,0 +1,51 @@
+
+.hero {
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+}
+
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+
+.hero-content h1 {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+
+.hero-content p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+
+.explore-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  background: #ff7f50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.explore-btn:hover {
+  background: #ff5722;
+}

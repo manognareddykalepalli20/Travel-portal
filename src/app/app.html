@@ -6,17 +6,15 @@
     <a routerLink="/destinations">Destinations</a>
     <a routerLink="/booking">Bookings</a>
     <a routerLink="/contact">Contact</a>
+    <a routerLink="/signup">Signup</a>
+
+    
+    <a *ngIf="!isLoggedIn()" routerLink="/login">Login</a>
+
+    
+    <button *ngIf="isLoggedIn()" (click)="logout()">Logout</button>
   </div>
 </nav>
 
-<section class="hero">
-  <h1>Explore Your Next Adventure</h1>
-  <p>Discover breathtaking locations curated just for you.</p>
-
-  <input
-    type="text"
-    placeholder="Search destinations..."
-  />
-</section>
 
 <router-outlet></router-outlet>

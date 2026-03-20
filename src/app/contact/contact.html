@@ -1,0 +1,58 @@
+<div class="contact-container">
+
+  
+  <h1 class="title">Travsphere</h1>
+  <p class="subtitle">Put that mileage on your soul!</p>
+
+  <div class="contact-grid">
+
+    
+    <div class="section">
+      <h3>Quick Links</h3>
+      <p>Home</p>
+      <p>Destinations</p>
+      <p>Packages</p>
+      <p>Contact Us</p>
+    </div>
+
+    
+    <div class="section">
+      <h3>Contact</h3>
+      <p>Email: support@travelsphere.com</p>
+      <p>Phone: +91 9999999999</p>
+      <p>Address: Tirupati, India</p>
+
+      <div class="icons">
+        <span>📷</span>
+        <span>💼</span>
+        <span>▶</span>
+        <span>✖</span>
+      </div>
+    </div>
+
+    
+    <div class="section">
+      <h3>Send Message</h3>
+
+      <input type="text" placeholder="Your Name" [(ngModel)]="name">
+      <input type="email" placeholder="Your Email" [(ngModel)]="email">
+      <textarea placeholder="Your Message" [(ngModel)]="message"></textarea>
+
+      <button (click)="sendMessage()">Send</button>
+    </div>
+
+  </div>
+
+  
+  <div class="newsletter">
+    <h3>Newsletter</h3>
+    <p>
+      Subscribe to our newsletter to receive travel guide articles,
+      offers, and updates.
+    </p>
+
+    <input type="email" placeholder="Enter your email" [(ngModel)]="subscribeEmail">
+    <button (click)="subscribe()">Subscribe</button>
+  </div>
+
+</div>
